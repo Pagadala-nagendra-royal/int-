@@ -1,0 +1,15 @@
+number=5
+print(number)
+print(type(number))
+num=6
+print(num)
+binary=bin(num)
+print(binary)
+num=8
+print(num)
+octal=oct(num)
+print(octal)
+num=16
+print(num)
+hex_decimal=hex(num)
+print(hex_decimal)
