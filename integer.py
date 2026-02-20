@@ -1,0 +1,9 @@
+student_age=27
+print(student_age)
+print(type(student_age))
+total_marks=700
+print(total_marks)
+print(type(total_marks))
+year_of_passing=2024
+print(year_of_passing)
+print(type(year_of_passing))
